@@ -1,0 +1,16 @@
+{
+  "name": "atlantis-root",
+  "private": true,
+  "scripts": {
+    "prototype:install": "cd prototype/react && npm install",
+    "prototype:dev": "cd prototype/react && npm run dev",
+    "prototype:build": "cd prototype/react && npm run build",
+    "prototype:preview": "cd prototype/react && npm run preview"
+  },
+  "dependencies": {
+    "@types/node": "^18.0.0",
+    "@types/prompt-sync": "^4.1.1",
+    "prompt-sync": "^4.2.0"
+  }
+}
+

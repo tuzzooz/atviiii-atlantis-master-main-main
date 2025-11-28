@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{ --bg:#f6f8fa; --accent:#0366d6; --muted:#6a737d }
+body{ font-family: Inter,Segoe UI,Roboto,Arial, sans-serif; background:var(--bg); margin:0; color:#111 }
+
+.container{ max-width:1100px; margin:28px auto; padding:18px }
+.toolbar{ display:flex; align-items:center; justify-content:space-between; gap:12px; margin-bottom:18px }
+.toolbar h1{ margin:0; font-size:20px }
+.toolbar-nav a{ margin-left:12px; color:var(--muted); text-decoration:none; padding:8px 10px; border-radius:6px }
+.toolbar-nav a.active{ color:var(--accent); background:rgba(3,102,214,0.08) }
+.card{ background:#fff; border-radius:8px; box-shadow:0 1px 4px rgba(0,0,0,0.06); margin-bottom:16px; overflow:hidden }
+.card-header{ display:flex; align-items:center; justify-content:space-between; padding:12px 16px; border-bottom:1px solid #eee }
+.card-header h2{ margin:0; font-size:16px }
+.card-actions{ display:flex; gap:8px }
+.card-body{ padding:16px }
+.table{ width:100%; border-collapse:collapse; margin-top:8px }
+.table th,.table td{ border:1px solid #eee; padding:10px; text-align:left }
+.table tbody tr:nth-child(even){ background:#fafafa }
+.form{ display:flex; flex-direction:column; gap:10px }
+.form label{ display:flex; flex-direction:column; font-size:14px }
+.form input,.form select{ padding:10px; font-size:14px; border:1px solid #ddd; border-radius:6px }
+.form-actions{ margin-top:12px; display:flex; gap:8px }
+.modal{ position:fixed; inset:0; background:rgba(0,0,0,0.45); display:flex; align-items:center; justify-content:center; padding:16px }
+.modal-body{ background:white; padding:0; border-radius:8px; min-width:360px; max-width:720px; width:100%; overflow:hidden }
+.modal-header{ display:flex; align-items:center; justify-content:space-between; padding:12px 16px; border-bottom:1px solid #eee }
+.modal-content{ padding:16px }
+.btn{ padding:8px 12px; border-radius:6px; border:1px solid transparent; background:#f3f4f6 }
+.btn.primary{ background:var(--accent); color:white; border-color:transparent }
+.btn:active{ transform:translateY(1px) }
+
